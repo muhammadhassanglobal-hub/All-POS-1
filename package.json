@@ -1,0 +1,13 @@
+{
+  "name": "nexora-pos",
+  "version": "4.0.0",
+  "description": "Nexora POS v4.0 \u2014 Enterprise Shop & Mall Management System (Windows EXE & Android APK)",
+  "private": true,
+  "dependencies": {
+    "@capacitor/android": "^6.1.2",
+    "@capacitor/core": "^6.1.2"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.1.2"
+  }
+}
